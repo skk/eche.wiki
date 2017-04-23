@@ -7,3 +7,5 @@
 * https://glebbahmutov.com/blog/javascript-needs-compile-step/
 * https://scotch.io/tutorials/better-node-with-es6-pt-i
 * https://github.com/sindresorhus/awesome-nodejs
+* http://lisperator.net/pltut/
+* https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
