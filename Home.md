@@ -9,3 +9,4 @@
 * https://github.com/sindresorhus/awesome-nodejs
 * http://lisperator.net/pltut/
 * https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
+* http://norvig.com/lispy.html
